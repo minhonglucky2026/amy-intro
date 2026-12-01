@@ -1,4 +1,4 @@
-/* 数智玄策 · 创业档案 — 交互脚本 */
+/* 关于艾米 · 创业档案 — 交互脚本 */
 (function(){
   'use strict';
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;

@@ -1,4 +1,4 @@
-/* 数智玄策 · 访客留言 — 接入 WorkBuddy 云数据库（guestbook 表）
+/* 关于艾米 · 访客留言 — 接入 WorkBuddy 云数据库（guestbook 表）
  * 纯静态站点，无构建步骤：SDK 以 CDN <script> 形式加载，全局对象 WorkBuddyCloud。
  * 只使用公开配置初始化一次客户端；留言为公开可读、允许匿名写入。 */
 (function () {
